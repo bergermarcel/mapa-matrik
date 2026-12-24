@@ -46,6 +46,7 @@
    "scan": 152,
    "type": "N",
    "year": 1877,
+   "year_to": 1878,
    "place": "Budeč",
    "by": "schranka"
   }
@@ -62,6 +63,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ]
 }

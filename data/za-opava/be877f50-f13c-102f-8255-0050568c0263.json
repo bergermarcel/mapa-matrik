@@ -22,7 +22,7 @@
    "type": "Z",
    "year": 1834,
    "year_to": 1836,
-   "months": "XI–II",
+   "months": "XI–I",
    "by": "schranka"
   },
   {
@@ -44,7 +44,7 @@
    "type": "Z",
    "year": 1843,
    "year_to": 1844,
-   "months": "XI–VIII",
+   "months": "XI–X",
    "by": "schranka"
   },
   {
@@ -151,6 +151,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ]
 }

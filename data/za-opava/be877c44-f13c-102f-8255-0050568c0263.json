@@ -21,14 +21,17 @@
    "scan": 4,
    "type": "O",
    "year": 1805,
-   "year_to": 1806,
+   "year_to": 1807,
+   "months": "XI–I",
    "page": "6–7",
    "by": "schranka"
   },
   {
    "scan": 16,
    "type": "O",
-   "year": 1840,
+   "year": 1838,
+   "year_to": 1840,
+   "months": "II–II",
    "by": "schranka"
   },
   {
@@ -126,6 +129,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ]
 }

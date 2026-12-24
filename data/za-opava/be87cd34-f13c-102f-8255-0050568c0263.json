@@ -39,7 +39,7 @@
    "scan": 5,
    "type": "Z",
    "year": 1808,
-   "months": "III–VIII",
+   "months": "III–XII",
    "page": "8–9",
    "by": "schranka"
   },
@@ -57,6 +57,7 @@
    "type": "Z",
    "year": 1809,
    "year_to": 1810,
+   "months": "VIII–II",
    "page": "12–13",
    "by": "schranka"
   },
@@ -97,6 +98,7 @@
    "scan": 12,
    "type": "Z",
    "year": 1812,
+   "months": "VII–X",
    "page": "22–23",
    "by": "schranka"
   },
@@ -164,6 +166,7 @@
    "type": "Z",
    "year": 1815,
    "year_to": 1816,
+   "months": "XII–III",
    "page": "38–39",
    "by": "schranka"
   },
@@ -279,6 +282,8 @@
    "scan": 63,
    "type": "Z",
    "year": 1835,
+   "year_to": 1836,
+   "months": "VIII–IV",
    "by": "schranka"
   },
   {
@@ -302,6 +307,7 @@
    "scan": 72,
    "type": "Z",
    "year": 1839,
+   "months": "I–VII",
    "page": "142–143",
    "by": "schranka"
   },
@@ -309,7 +315,7 @@
    "scan": 82,
    "type": "Z",
    "year": 1843,
-   "months": "III–IV",
+   "months": "III–VI",
    "page": "162–163",
    "by": "schranka"
   },
@@ -325,6 +331,8 @@
    "scan": 108,
    "type": "Z",
    "year": 1850,
+   "year_to": 1851,
+   "months": "IX–I",
    "page": "214–215",
    "by": "schranka"
   }
@@ -337,6 +345,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ],
  "places": [

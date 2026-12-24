@@ -14,6 +14,7 @@
    "scan": 2,
    "type": "N",
    "year": 1807,
+   "months": "I–III",
    "page": "2–3",
    "by": "schranka"
   },
@@ -21,6 +22,7 @@
    "scan": 19,
    "type": "N",
    "year": 1811,
+   "months": "I–IV",
    "page": "36–37",
    "by": "schranka"
   },
@@ -28,6 +30,7 @@
    "scan": 31,
    "type": "N",
    "year": 1814,
+   "months": "V–X",
    "page": "50–51",
    "by": "schranka"
   },
@@ -35,6 +38,7 @@
    "scan": 118,
    "type": "N",
    "year": 1835,
+   "months": "I–IV",
    "page": "222–223",
    "by": "schranka"
   },
@@ -43,6 +47,7 @@
    "type": "N",
    "year": 1835,
    "year_to": 1836,
+   "months": "XII–III",
    "page": "228–229",
    "by": "schranka"
   }
@@ -51,6 +56,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ],
  "places": [

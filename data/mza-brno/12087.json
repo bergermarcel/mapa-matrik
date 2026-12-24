@@ -22,7 +22,8 @@
    "scan": 21,
    "type": "O",
    "year": 1916,
-   "year_to": 1918,
+   "year_to": 1919,
+   "months": "X–I",
    "by": "schranka"
   },
   {
@@ -93,6 +94,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ],
  "places": [

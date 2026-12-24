@@ -13,8 +13,9 @@
   {
    "scan": 98,
    "type": "O",
-   "year": 1797,
+   "year": 1793,
    "year_to": 1798,
+   "months": "II–II",
    "place": "Březí",
    "note": "pravá strana",
    "by": "schranka"
@@ -22,8 +23,9 @@
   {
    "scan": 104,
    "type": "O",
-   "year": 1824,
+   "year": 1823,
    "year_to": 1825,
+   "months": "XI–II",
    "place": "Březí",
    "note": "pravá strana",
    "by": "schranka"
@@ -40,7 +42,8 @@
    "scan": 121,
    "type": "O",
    "year": 1862,
-   "year_to": 1863,
+   "year_to": 1864,
+   "months": "II–X",
    "page": "196–197",
    "place": "Březí",
    "by": "schranka"
@@ -56,8 +59,9 @@
   {
    "scan": 203,
    "type": "O",
-   "year": 1818,
+   "year": 1816,
    "year_to": 1819,
+   "months": "II–II",
    "place": "Vatín",
    "by": "schranka"
   }
@@ -66,6 +70,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-24"
   }
  ],
  "places": [
