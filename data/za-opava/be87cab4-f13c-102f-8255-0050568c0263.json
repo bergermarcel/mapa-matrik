@@ -93,6 +93,15 @@
    "by": "schranka"
   },
   {
+   "scan": 130,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1792,
+   "months": "XI–II",
+   "page": "8–9",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 131,
    "type": "O",
    "year": 1792,
@@ -187,6 +196,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-25"
   }
  ],
  "places": [
