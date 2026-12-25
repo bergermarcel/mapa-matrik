@@ -115,6 +115,32 @@
    "year": 1841,
    "year_to": 1842,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1800,
+   "months": "V–XI",
+   "page": "1",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "IX–V",
+   "page": "2–3",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1810,
+   "months": "VIII–II",
+   "page": "8–9",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
