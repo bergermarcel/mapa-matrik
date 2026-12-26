@@ -18,6 +18,92 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "N",
+   "year": 1800,
+   "months": "I–V",
+   "page": "1",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "VI–I",
+   "page": "2–3",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1801,
+   "months": "II–V",
+   "page": "4–5",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "VI–III",
+   "page": "6–7",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1802,
+   "months": "III–X",
+   "page": "8–9",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "XII–VII",
+   "page": "10–11",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "VII–I",
+   "page": "12–13",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1804,
+   "months": "II–XI",
+   "page": "14–15",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "XII–V",
+   "page": "16–17",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "V–I",
+   "page": "18–19",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 24,
    "type": "N",
    "year": 1812,
@@ -304,6 +390,10 @@
   {
    "by": "bergermarcel",
    "date": "2026-12-25"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-26"
   }
  ]
 }
