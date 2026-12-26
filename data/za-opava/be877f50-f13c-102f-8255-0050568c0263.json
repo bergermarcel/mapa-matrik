@@ -239,6 +239,74 @@
    "type": "Z",
    "year": 1881,
    "by": "O-Palda"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1878,
+   "year_to": 1879,
+   "months": "X–II",
+   "page": "179–180",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1879,
+   "months": "II–VI",
+   "page": "181–182",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1879,
+   "year_to": 1880,
+   "months": "VI–II",
+   "page": "183–184",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "months": "X–IV",
+   "page": "187–188",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1881,
+   "months": "IV–IX",
+   "page": "189–190",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1882,
+   "months": "I–III",
+   "page": "193–194",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1882,
+   "months": "III–X",
+   "page": "195–196",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1883,
+   "months": "X–III",
+   "page": "197–198",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
@@ -257,6 +325,10 @@
   {
    "by": "bergermarcel",
    "date": "2026-12-25"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-26"
   }
  ]
 }
