@@ -141,6 +141,15 @@
    "months": "VIII–II",
    "page": "8–9",
    "by": "bergermarcel"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "I–V",
+   "page": "4–5",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
@@ -159,6 +168,10 @@
   {
    "by": "bergermarcel",
    "date": "2026-12-24"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-26"
   }
  ]
 }
