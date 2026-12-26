@@ -411,6 +411,55 @@
    "months": "X–XII",
    "place": "Valašské Meziříčí",
    "by": "bergermarcel"
+  },
+  {
+   "scan": 392,
+   "type": "N",
+   "year": 1799,
+   "months": "I–XI",
+   "place": "Bynina",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 406,
+   "type": "N",
+   "year": 1790,
+   "months": "III–VI",
+   "place": "Krhová",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 407,
+   "type": "N",
+   "year": 1790,
+   "months": "VI–VIII",
+   "place": "Krhová",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 408,
+   "type": "N",
+   "year": 1790,
+   "months": "IX–XI",
+   "place": "Krhová",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 409,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XI–IV",
+   "place": "Krhová",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 410,
+   "type": "N",
+   "year": 1791,
+   "months": "IV–X",
+   "place": "Krhová",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
