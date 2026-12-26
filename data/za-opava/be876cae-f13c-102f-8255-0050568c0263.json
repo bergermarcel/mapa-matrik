@@ -306,6 +306,79 @@
    "months": "VI",
    "place": "Křivé",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1783,
+   "months": "II–IV",
+   "page": "196–197",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–V",
+   "page": "198–199",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1783,
+   "months": "V–VIII",
+   "page": "200–201",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1783,
+   "months": "VIII–X",
+   "page": "202–203",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1783,
+   "months": "X–XII",
+   "page": "204–205",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XII–I",
+   "page": "206–207",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1784,
+   "months": "I–III",
+   "page": "208–209",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1784,
+   "months": "III–IV",
+   "page": "210–211",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1784,
+   "months": "IV",
+   "page": "212",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
@@ -320,6 +393,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-26"
   }
  ]
 }
