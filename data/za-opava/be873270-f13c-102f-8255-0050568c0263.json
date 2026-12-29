@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be873270-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be873270-f13c-102f-8255-0050568c0263",
+ "signature": "NJ VI 7",
+ "parish": "Kunín",
+ "records": {
+  "Z": "1836–1876"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1852,
+   "months": "XI–XII",
+   "page": "92–93",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–II",
+   "page": "94–95",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1853,
+   "months": "II–V",
+   "page": "96–97",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1853,
+   "months": "VI–XII",
+   "page": "98–99",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–X",
+   "page": "100–101",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1855,
+   "months": "X–IV",
+   "page": "102–103",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1855,
+   "months": "IV–IX",
+   "page": "104–105",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1855,
+   "months": "IX–XII",
+   "page": "106–107",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  }
+ ],
+ "places": [
+  "Kunín"
+ ],
+ "place_codes": {
+  "Kunín": 77283
+ }
+}
