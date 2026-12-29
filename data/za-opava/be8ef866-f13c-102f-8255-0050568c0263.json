@@ -19,6 +19,31 @@
    "by": "schranka"
   },
   {
+   "scan": 8,
+   "type": "Z",
+   "year": 1878,
+   "year_to": 1879,
+   "months": "XII–V",
+   "page": "14–15",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1879,
+   "months": "V–XII",
+   "page": "16–17",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1880,
+   "months": "I–VII",
+   "page": "18–19",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 11,
    "type": "Z",
    "year": 1880,
@@ -59,6 +84,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-29"
   }
  ],
  "places": [
