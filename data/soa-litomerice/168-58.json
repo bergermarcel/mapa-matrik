@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "168-58",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7dfb",
+ "signature": "168/58",
+ "parish": "Trmice",
+ "district": "Ústí nad Labem",
+ "places": [
+  "Trmice"
+ ],
+ "records": {
+  "O": "1890–1906"
+ },
+ "scans": 208,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "page": "fol. 57",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "page": "fol. 58",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1895,
+   "year_to": 1896,
+   "months": "XI–I",
+   "page": "fol. 59",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1896,
+   "months": "II",
+   "page": "fol. 60",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1896,
+   "months": "II–V",
+   "page": "fol. 61",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1896,
+   "months": "V–VI",
+   "page": "fol. 62",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1896,
+   "months": "VI–VII",
+   "page": "fol. 63",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1896,
+   "months": "VIII",
+   "page": "fol. 64",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1896,
+   "months": "IX",
+   "page": "fol. 65",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  }
+ ]
+}
