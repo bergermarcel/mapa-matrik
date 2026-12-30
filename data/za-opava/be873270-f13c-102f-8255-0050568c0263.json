@@ -361,6 +361,31 @@
    "months": "VII–IX",
    "page": "176–177",
    "by": "bergermarcel"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1866,
+   "months": "IX–X",
+   "page": "178–179",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1866,
+   "months": "X–XII",
+   "page": "180–181",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1867,
+   "months": "XII–III",
+   "page": "182–183",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
