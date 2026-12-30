@@ -139,6 +139,72 @@
    "months": "XI–II",
    "page": "122–123",
    "by": "bergermarcel"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1859,
+   "months": "III–VII",
+   "page": "124–125",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1859,
+   "months": "VIII–XI",
+   "page": "126–127",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1860,
+   "months": "XII–III",
+   "page": "128–129",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1860,
+   "months": "III–IX",
+   "page": "130–131",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1860,
+   "months": "IX–XII",
+   "page": "132–133",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "XII–II",
+   "page": "134–135",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1861,
+   "months": "II–V",
+   "page": "136–137",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–X",
+   "page": "138–139",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
