@@ -52,6 +52,14 @@
    "year": 1841,
    "page": "138–139",
    "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1841,
+   "letters": "D–G",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
@@ -70,6 +78,10 @@
   {
    "by": "bergermarcel",
    "date": "2026-12-30"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
   }
  ],
  "places": [
